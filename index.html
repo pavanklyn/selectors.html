@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Selectors Demo</title>
+  <style>
+    /* Type selector */
+    p {
+      color: green;
+    }
+
+    /* Class selector */
+    .highlight {
+      background-color: yellow;
+    }
+
+    /* ID selector */
+    #special {
+      color: blue;
+      font-weight: bold;
+    }
+
+    /* Descendant selector */
+    div p {
+      font-style: italic;
+      color: purple;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Selectors Example</h1>
+
+  <p>This is a normal paragraph (green by type selector).</p>
+
+  <p class="highlight">This paragraph has a yellow background (class selector).</p>
+
+  <p id="special">This one is blue and bold (id selector).</p>
+
+  <div>
+    <p>This paragraph is inside a div (descendant selector, purple italic).</p>
+  </div>
+</body>
+</html>
